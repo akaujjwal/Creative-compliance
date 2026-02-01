@@ -1,0 +1,5 @@
+{
+  "name": "Brief Compliance Engine",
+  "description": "A design QA tool that strictly judges creative submissions against a brief and references using AI vision.",
+  "requestFramePermissions": []
+}
